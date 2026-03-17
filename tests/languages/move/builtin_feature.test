@@ -1,0 +1,24 @@
+address bool signer
+u8 u16 u32 u64 u128 u256
+vector
+
+----------------------------------------------------
+
+[
+	["builtin", "address"],
+	["builtin", "bool"],
+	["builtin", "signer"],
+
+	["builtin", "u8"],
+	["builtin", "u16"],
+	["builtin", "u32"],
+	["builtin", "u64"],
+	["builtin", "u128"],
+	["builtin", "u256"],
+
+	["builtin", "vector"]
+]
+
+----------------------------------------------------
+
+Checks for built-in types.

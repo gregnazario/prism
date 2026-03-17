@@ -1,0 +1,15 @@
+#[view]
+#[test]
+#[expected_failure(abort_code = 1)]
+
+----------------------------------------------------
+
+[
+	["attribute", ["#[view]"]],
+	["attribute", ["#[test]"]],
+	["attribute", ["#[expected_failure(abort_code = 1)]"]]
+]
+
+----------------------------------------------------
+
+Checks for attributes/annotations.

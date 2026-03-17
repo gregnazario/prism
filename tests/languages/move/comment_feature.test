@@ -1,0 +1,16 @@
+// single line
+/// doc comment
+/* multi
+line */
+
+----------------------------------------------------
+
+[
+	["comment", "// single line"],
+	["comment", "/// doc comment"],
+	["comment", "/* multi\r\nline */"]
+]
+
+----------------------------------------------------
+
+Checks for comments.

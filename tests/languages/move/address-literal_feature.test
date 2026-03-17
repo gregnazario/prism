@@ -1,0 +1,17 @@
+@0x1
+@0xCAFE
+@aptos_framework
+@std
+
+----------------------------------------------------
+
+[
+	["address-literal", "@0x1"],
+	["address-literal", "@0xCAFE"],
+	["address-literal", "@aptos_framework"],
+	["address-literal", "@std"]
+]
+
+----------------------------------------------------
+
+Checks for address literals.

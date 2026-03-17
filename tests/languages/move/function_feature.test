@@ -1,0 +1,25 @@
+foo(
+bar_baz(
+init_module(
+borrow_global::<T>(
+
+----------------------------------------------------
+
+[
+	["function", "foo"],
+	["punctuation", "("],
+	["function", "bar_baz"],
+	["punctuation", "("],
+	["function", "init_module"],
+	["punctuation", "("],
+	["function", "borrow_global"],
+	["operator", "::"],
+	["operator", "<"],
+	["class-name", "T"],
+	["operator", ">"],
+	["punctuation", "("]
+]
+
+----------------------------------------------------
+
+Checks for function calls.

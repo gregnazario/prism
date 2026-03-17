@@ -788,6 +788,10 @@
 			"title": "MoonScript",
 			"owner": "RunDevelopment"
 		},
+		"move": {
+			"title": "Move",
+			"owner": "gregnazario"
+		},
 		"n1ql": {
 			"title": "N1QL",
 			"owner": "TMWilds"

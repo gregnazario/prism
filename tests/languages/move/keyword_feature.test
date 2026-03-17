@@ -1,0 +1,80 @@
+abort
+acquires
+as
+break
+const
+continue
+else
+entry
+enum;
+friend
+fun;
+has
+if
+inline
+let
+loop
+macro
+match
+module;
+move
+mut
+native
+public
+return
+script
+spec
+struct;
+use;
+while
+
+public(friend)
+public(package)
+public(script)
+
+----------------------------------------------------
+
+[
+	["keyword", "abort"],
+	["keyword", "acquires"],
+	["keyword", "as"],
+	["keyword", "break"],
+	["keyword", "const"],
+	["keyword", "continue"],
+	["keyword", "else"],
+	["keyword", "entry"],
+	["keyword", "enum"],
+	["punctuation", ";"],
+	["keyword", "friend"],
+	["keyword", "fun"],
+	["punctuation", ";"],
+	["keyword", "has"],
+	["keyword", "if"],
+	["keyword", "inline"],
+	["keyword", "let"],
+	["keyword", "loop"],
+	["keyword", "macro"],
+	["keyword", "match"],
+	["keyword", "module"],
+	["punctuation", ";"],
+	["keyword", "move"],
+	["keyword", "mut"],
+	["keyword", "native"],
+	["keyword", "public"],
+	["keyword", "return"],
+	["keyword", "script"],
+	["keyword", "spec"],
+	["keyword", "struct"],
+	["punctuation", ";"],
+	["keyword", "use"],
+	["punctuation", ";"],
+	["keyword", "while"],
+
+	["keyword", "public(friend)"],
+	["keyword", "public(package)"],
+	["keyword", "public(script)"]
+]
+
+----------------------------------------------------
+
+Checks for keywords.

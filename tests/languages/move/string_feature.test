@@ -1,0 +1,17 @@
+"hello"
+"escape \"this\""
+b"byte string"
+b"escape \\n"
+
+----------------------------------------------------
+
+[
+	["string", "\"hello\""],
+	["string", "\"escape \\\"this\\\"\""],
+	["string", "b\"byte string\""],
+	["string", "b\"escape \\\\n\""]
+]
+
+----------------------------------------------------
+
+Checks for strings, including byte strings.

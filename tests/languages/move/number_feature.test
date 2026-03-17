@@ -1,0 +1,27 @@
+0
+42
+1_000_000
+0x1
+0xCAFE
+0xFF_FF
+100u8
+256u64
+1000u128
+
+----------------------------------------------------
+
+[
+	["number", "0"],
+	["number", "42"],
+	["number", "1_000_000"],
+	["number", "0x1"],
+	["number", "0xCAFE"],
+	["number", "0xFF_FF"],
+	["number", "100u8"],
+	["number", "256u64"],
+	["number", "1000u128"]
+]
+
+----------------------------------------------------
+
+Checks for numbers, including hex and type-suffixed literals.

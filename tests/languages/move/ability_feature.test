@@ -1,0 +1,14 @@
+copy drop key store
+
+----------------------------------------------------
+
+[
+	["ability", "copy"],
+	["ability", "drop"],
+	["ability", "key"],
+	["ability", "store"]
+]
+
+----------------------------------------------------
+
+Checks for abilities.
